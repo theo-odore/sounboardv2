@@ -3,11 +3,11 @@
   "rewrites": [
     {
       "source": "/api/:match*",
-      "destination": "https://headphones-reconstruction-winds-decimal.trycloudflare.com/api/:match*"
+      "destination": "https://homeserver.tail55d7be.ts.net:8443/api/:match*"
     },
     {
       "source": "/uploads/:match*",
-      "destination": "https://headphones-reconstruction-winds-decimal.trycloudflare.com/uploads/:match*"
+      "destination": "https://homeserver.tail55d7be.ts.net:8443/uploads/:match*"
     }
   ]
 }
